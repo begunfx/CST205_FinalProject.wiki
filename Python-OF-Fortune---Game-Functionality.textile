@@ -180,7 +180,16 @@ This is a general plan - you can make changes later
 12/5 - Workflow/Game Functionality through pseudo code
 12/6 - Workflow/Game Functionality through pseudo code: Part II
 finalize division of project by team member
+12/9 - Work-in-progress of game & testing
+12/11 - Initial completion of game & testing
+12/13 - Add functionality
+capability for more quotes
+12/14 - Debugging & Testing
+12/15 - Debugging, Testing, & Assignment submission
+
+
 
 https://github.com/begunfx/CST205_FinalProject
 
+https://github.com/begunfx/CST205_FinalProject
 
