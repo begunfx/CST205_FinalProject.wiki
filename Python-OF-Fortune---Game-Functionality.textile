@@ -1,14 +1,14 @@
 Python of Fortune
 Team 4
 
-````__Base game is Wheel of fortune__````
-````__Use movie quotes as answers__````
-````__Break up movie quotes by words__````
-````__As User guesses word, he/she can play the audio of the quote which will only play the guessed words (with spaces)__````
-````__If they guess the quote, then they can play back the completed audio__````
-````__We can build a random number generator that lists the numbers and then the one that the player lands on - this can be .....with sound effects.__````
-````__When they guess the quote we can also display the movie poster that the quote is from.__````
-````__Like Wheel of fortune, they start out with a certain amount of money, and every time they spin, their guesses are .....worth the amount that comes up using the random generated function. They are then added to their running total. If .....they guess wrong, that amount is deducted from their total. If they hit zero money, they lose.__````
+Base game is Wheel of fortune
+Use movie quotes as answers
+Break up movie quotes by words
+As User guesses word, he/she can play the audio of the quote which will only play the guessed words (with spaces)
+If they guess the quote, then they can play back the completed audio
+We can build a random number generator that lists the numbers and then the one that the player lands on - this can be .....with sound effects.
+When they guess the quote we can also display the movie poster that the quote is from.
+Like Wheel of fortune, they start out with a certain amount of money, and every time they spin, their guesses are .....worth the amount that comes up using the random generated function. They are then added to their running total. If .....they guess wrong, that amount is deducted from their total. If they hit zero money, they lose.
 ----------------------------------------------------------
 Game sound list:
 Spinning Sound + Final result [Wheel Spin]
@@ -182,4 +182,5 @@ This is a general plan - you can make changes later
 finalize division of project by team member
 
 https://github.com/begunfx/CST205_FinalProject
+
 
