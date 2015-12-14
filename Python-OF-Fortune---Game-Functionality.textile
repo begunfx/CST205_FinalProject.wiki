@@ -25,7 +25,7 @@ dialogClip - eventually to be a list of 8 clips; only one to start with
 finalDialog - original dialog string
 userGuesses - list of letters guessed
 phraseState - dashes and letters based on what’s been guessed so far (add punctuation from dialog to the phraseState automatically)
-spinTheWheel(): Random Number generation with sound (in dollar form) returns value for letter to choose (10 numbers between 0 - $500)
+spinTheWheel(): Random Number generation with sound (in dollar form) returns value for letter to choose (10 numbers between 0 - $990)
 userMenu(): All options available to user to play the game.
 Exit
 Spin the wheel
